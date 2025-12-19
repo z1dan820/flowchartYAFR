@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YAFR - Hydroponic Future</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top,#e8f5e9,#e3f2fd);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.logo-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.brand {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 6px;
+  margin-top: 14px;
+  color: #1b5e20;
+}
+
+.tagline {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #388e3c;
+  margin-bottom: 22px;
+}
+
+/* BUTTON */
+.btn-flowchart {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: linear-gradient(135deg,#2ecc71,#00bcd4);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-flowchart:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 35px rgba(0,0,0,0.3);
+}
+
+.btn-flowchart:active {
+  transform: scale(0.98);
+}
+
+.btn-flowchart i {
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="logo-container">
+
+<!-- SVG LOGO -->
+<svg width="220" height="220" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ecc71"/>
+      <stop offset="100%" stop-color="#00bcd4"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="88" fill="url(#grad)"/>
+
+  <path d="M100 45
+           C70 55,55 85,65 115
+           C75 150,120 160,135 120
+           C145 90,125 60,100 45Z"
+        fill="#ffffff"/>
+
+  <path d="M100 70
+           C92 88,85 100,85 112
+           C85 125,95 135,100 135
+           C105 135,115 125,115 112
+           C115 100,108 88,100 70Z"
+        fill="#00bcd4"/>
+
+  <path d="M95 80 L100 95 L105 80"
+        stroke="#1b5e20"
+        stroke-width="4"
+        fill="none"
+        stroke-linecap="round"/>
+</svg>
+
+<div class="brand">YAFR</div>
+<div class="tagline">HYDROPONIK</div>
+
+<!-- BUTTON -->
+<a class="btn-flowchart" href="https://flowchart-red.vercel.app/" target="_blank">
+  🌱 Lihat Flowchart Usaha
+</a>
+
+</div>
+
+</body>
+</html>
